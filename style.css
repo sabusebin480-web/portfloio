@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #0b0f19;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #111827, #1f2933);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.hero-content h2 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-top: 10px;
+    color: #9ca3af;
+}
+
+.hero-content p {
+    max-width: 520px;
+    margin: 20px auto;
+    color: #d1d5db;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 12px 32px;
+    background: #2563eb;
+    color: #ffffff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background: #1e40af;
+}
+
+/* Sections */
+.section {
+    padding: 80px 10%;
+}
+
+.section h3 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* About */
+.about p {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #cbd5e1;
+}
+
+/* Skills */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.skill {
+    background: #111827;
+    border: 1px solid #1f2937;
+    padding: 18px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+/* Projects */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: #111827;
+    border: 1px solid #1f2937;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.project-card h4 {
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+/* Feedback */
+.feedback-form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+    background: #0b1220;
+    border: 1px solid #1f2937;
+    padding: 14px;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+.feedback-form input::placeholder,
+.feedback-form textarea::placeholder {
+    color: #9ca3af;
+}
+
+.feedback-form button {
+    background: #2563eb;
+    color: #ffffff;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.feedback-form button:hover {
+    background: #1e40af;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+}
+
+.contact span {
+    color: #60a5fa;
+}
+
+/* Footer */
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #9ca3af;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.4rem;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+}
